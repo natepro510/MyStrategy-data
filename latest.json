@@ -3,7 +3,7 @@
   "market": "BTCUSDT spot",
   "interval": "4h",
   "provider": "Binance data-api.binance.vision",
-  "retrieved_at_utc": "2026-12-11T01:23:36.873087Z",
+  "retrieved_at_utc": "2026-12-11T03:08:19.778419Z",
   "latest_completed_candle_utc": "2026-12-10T23:59:59.999000Z",
   "candle_count": 299,
   "candles": [
