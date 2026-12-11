@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "successful_source": "Binance market-data-only",
-  "retrieved_at_utc": "2026-12-11T03:19:07.909545Z",
+  "retrieved_at_utc": "2026-12-11T03:21:45.110369Z",
   "latest_completed_candle_utc": "2026-12-10T23:59:59.999000Z",
   "candle_count": 299,
   "attempts": []
